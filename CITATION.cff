@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite the repository."
+title: "Production ML Data Quality Drift Remediation"
+type: software
+repository-code: "https://github.com/SUMAIRDERO62/production-ml-data-quality-drift-remediation"
+abstract: >-
+  Research companion repository documenting a proposed workflow for monitoring
+  production machine-learning data quality and drift, investigating detected
+  issues, and validating remediation.
